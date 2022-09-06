@@ -1,1 +1,1 @@
-Welcome to the spiget-api wiki!
+Welcome to the documentation for the spiget node.js integration library.
