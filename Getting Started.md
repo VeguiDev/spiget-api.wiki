@@ -42,6 +42,6 @@ const api = new SpigetAPI("example agent");
 // here we obtain list of resources
 let resources = await api.getResources();
 
-console.log(resources);
+console.log(resources); 
 
 ```
