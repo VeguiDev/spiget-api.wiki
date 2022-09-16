@@ -38,12 +38,12 @@ Example requesting resources (/api/v2/resources).
 
 ```json
 {
-    size: 10,
-    page: 1,
-    fields: ["id","title", "description", "downloads"],
-    sort: {
-        must: "most",
-        fiend: "downloads"
+    "size": 10,
+    "page": 1,
+    "fields": ["id","title", "description", "downloads"],
+    "sort": {
+        "must": "most",
+        "field": "downloads"
     }
 }
 ```
