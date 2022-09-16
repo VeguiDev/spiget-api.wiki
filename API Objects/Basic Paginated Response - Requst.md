@@ -1,4 +1,3 @@
-# Basic Paginated Response/Request
 
 **Index:**
 
