@@ -5,7 +5,8 @@ Welcome to the documentation for the spiget node.js integration library.
 *Index:*
 
 - [Basic](#basic)
-    - [Main Class](#main-class-spigetapi)
+    - [Installing](#installing)
+    - [Main Class](./SpigetAPI%20Class)
 - [API Objects](https://github.com/VeguiDev/spiget-api/wiki/Basic-Paginated-Response-&-Request)
 - [Example](#example)
 
@@ -13,29 +14,26 @@ Welcome to the documentation for the spiget node.js integration library.
 
 This library has a main class called SpigetAPI, this class has all the necessary methods to interact with the API.
 
-### Main Class (SpigetAPI)
 
-The constructor of this class has a required parameter which must be a string, which can contain anything.
+### Installing
 
-```ts
+Run this line in your terminal to install this package in your NPM project.
 
-const api = new SpigetAPI("example agent");
-
+```bash
+npm i spiget-api
 ```
 
-**Methods:**
+### Usage
 
-*To access all these methods you must instantiate the class.*
+Import and instance the main class.
 
-> api.getResources(options?)
+```ts
+import SpigetAPI from 'spiget-api';
 
-This method gets a list of resources.
+const api = new SpigetAPI("example_agent");
+```
 
-**Parameters:**
-
-    `options` *optional*: It is an object that contains settings for the request. [More](#)
-
-## Example
+#### Example
 
 ```ts
 import SpigetAPI from 'spiget-api';
