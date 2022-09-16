@@ -25,7 +25,7 @@ It is the request to an endpoint that returns a paginated list.
 `page` *(optional)*: It is the index of the page. *Default:1*
 
 `sort` *(optional)*: Sort the response according to a field.
-[object](#)
+[object](./Sort-Object)
 
 `fields` *(optional)*: List that contains the parameters that will be in the objects of the list.
 
