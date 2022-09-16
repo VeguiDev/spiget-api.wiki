@@ -4,11 +4,11 @@ Welcome to the documentation for the spiget node.js integration library.
 
 *Index:*
 
-- [Basic](#basic)
+- [Getting Started](#getting-started)
+  - [Basic](#basic)
     - [Installing](#installing)
-    - [Main Class](./SpigetAPI%20Class)
-- [API Objects](https://github.com/VeguiDev/spiget-api/wiki/Basic-Paginated-Response-&-Request)
-- [Example](#example)
+    - [Usage](#usage)
+      - [Example](#example)
 
 ## Basic
 

@@ -1,6 +1,7 @@
 
 **Index:**
 
-- [Basic Paginated Response & Request](https://github.com/VeguiDev/spiget-api/wiki/Basic-Paginated-Response-&-Request)
-
-- [Sort Object](./Sort-Object)
+* [Basic Paginated Response & Request](./Basic-Paginated-Response-&-Request)
+* [Search Request Config](./Search-Request-Config)
+* [Resource Request](./Resource%20Request)
+* [Sort Object](./sort-object)
