@@ -34,8 +34,9 @@ It is the request to an endpoint that returns a paginated list.
 
 ### Example
 
+Example requesting resources (/api/v2/resources).
+
 ```json
-// GetResources (/api/v2/resources)
 {
     size: 10,
     page: 1,
