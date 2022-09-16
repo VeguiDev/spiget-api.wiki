@@ -4,4 +4,4 @@
 
 * [Getting Started](https://github.com/VeguiDev/spiget-api/wiki#getting-started)
 
-### [API Objects](https://github.com/VeguiDev/spiget-api/wiki)
+### [API Objects](./API%20objects)
