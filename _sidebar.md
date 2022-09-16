@@ -7,6 +7,11 @@
 ### Clases
 
 * [SpigetAPI](./SpigetAPI%20Class)
+* [Resource](./resource-class)
+* [Author](./author-class)
+* [Category](./category-class)
+* [Review](./review-class)
+* [Update](./update-class)
 
 ### [API Objects](./API%20objects)
 
