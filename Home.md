@@ -33,6 +33,16 @@ import SpigetAPI from 'spiget-api';
 const api = new SpigetAPI("example_agent");
 ```
 
+Or if you using in browser
+
+```html
+<script src="https://unpkg.org/spiget-api@latest/dist/spiget-api.umd.min.js"></script>
+
+<script>
+    let api = new spigetapi("agent_name"); // To instance API Object
+</script>
+```
+
 #### Example
 
 ```ts
